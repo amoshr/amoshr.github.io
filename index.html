@@ -236,7 +236,7 @@ section.alt { background:color-mix(in srgb, var(--bg2) 80%, transparent); }
     <span class="badge rv"><b></b>Open to Business Analyst roles</span>
     <p class="signature rv" style="--d:.05s">Amosh <em>Roopsingh</em></p>
     <h1 class="rv" style="--d:.1s">Turning business needs into <em>clear requirements.</em></h1>
-    <p class="sub rv" style="--d:.2s">Business Analyst in Birmingham. SQL, Power BI and Excel for the numbers, plain requirements for the team that builds.</p>
+    <p class="sub rv" style="--d:.2s">Business Analyst in Birmingham. SQL, Python, Power BI and Excel for the numbers, plain requirements for the team that builds.</p>
     <div class="cta rv" style="--d:.3s"><a class="btn primary" href="#work">View work</a><a class="btn" href="https://www.linkedin.com/in/amosh-roop-singh-business-analyst" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/amoshr" target="_blank" rel="noopener">GitHub</a></div>
     <div class="tools rv" style="--d:.35s" id="tools" aria-label="Tools and documents I work with"></div>
     <a class="scrollhint rv" style="--d:.4s" href="#work">Skip to work <span>↓</span></a>
@@ -255,8 +255,28 @@ section.alt { background:color-mix(in srgb, var(--bg2) 80%, transparent); }
 </div></section>
 
 <section id="work" style="padding-top:0"><div class="wrap">
-  <div class="sec-h"><div><p class="mono">Selected work</p><h2 class="rv">Four projects, <em>honestly labelled.</em></h2></div><p class="mono">01 – 04</p></div>
+  <div class="sec-h"><div><p class="mono">Selected work</p><h2 class="rv">Five projects, <em>honestly labelled.</em></h2></div><p class="mono">01 – 05</p></div>
   <div class="work">
+
+    <article class="case rv">
+      <div class="case-t">
+        <p class="mono">2026 · Data pipeline and dashboard</p>
+        <h3>Local council spending pipeline</h3>
+        <p>Can a council finance team trust its spending figures, without losing track of the rows it removes?</p>
+        <div class="metrics"><div><b>50,000</b><span>rows reconciled</span></div><div><b>9</b><span>SQL checks passed</span></div><div><b>£494.7M</b><span>same total in every layer</span></div></div>
+        <p>Python (pandas) cleans the raw export and keeps every bad row in a rejected or review file with a reason code. PostgreSQL validates and loads the data in one transaction and logs each run in an audit table. A four-page Power BI dashboard shows spend against budget, suppliers and data quality. I wrote the BRD and data dictionary.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">PostgreSQL</span><span class="tag">Power BI</span><span class="tag">Data quality</span><span class="tag">BRD</span></div>
+        <p class="note">Course project. Synthetic data for six fictional councils.</p>
+        <a class="lnk" href="https://github.com/amoshr/council-spending-analysis" target="_blank" rel="noopener">View on GitHub →</a>
+      </div>
+      <div class="vis">
+        <div class="vlabel"><span class="mono">Where every row went</span><span class="mono">50,000 rows</span></div>
+        <div class="row"><span>Accepted</span><div class="track"><div class="fill" style="--w:99.14%"></div></div><em>49,570</em></div>
+        <div class="row"><span>Review</span><div class="track"><div class="fill" style="--w:0.5%"></div></div><em>250</em></div>
+        <div class="row"><span>Rejected</span><div class="track"><div class="fill" style="--w:0.36%"></div></div><em>180</em></div>
+        <div class="row"><span>Lost</span><div class="track"><div class="fill" style="--w:0%"></div></div><em>0</em></div>
+      </div>
+    </article>
 
     <article class="case rv">
       <div class="case-t">
@@ -332,7 +352,7 @@ section.alt { background:color-mix(in srgb, var(--bg2) 80%, transparent); }
   <div class="sec-h"><div><p class="mono">Interview me</p><h2 class="rv">Ask about <em>my work.</em></h2></div></div>
   <div class="chat rv">
     <div class="chat-side">
-      <div class="step"><span class="mono" id="stepn">1 / 4</span><div class="bar"><i id="stepbar"></i></div></div>
+      <div class="step"><span class="mono" id="stepn">1 / 5</span><div class="bar"><i id="stepbar"></i></div></div>
       <h3>Pick a question, or type your own.</h3>
       <div class="chips" id="chips" role="group" aria-label="Suggested questions"></div>
     </div>
@@ -382,8 +402,8 @@ section.alt { background:color-mix(in srgb, var(--bg2) 80%, transparent); }
 <section id="toolkit"><div class="wrap">
   <div class="sec-h"><div><p class="mono">Toolkit</p><h2 class="rv">What I use, <em>and what I'm learning.</em></h2></div></div>
   <div class="tk">
-    <div class="tkc rv"><h3>Used in projects and at work</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">SQL (MySQL)</span><span class="tag">Excel</span><span class="tag">draw.io</span><span class="tag">BRDs and user stories</span><span class="tag">Process maps</span></div></div>
-    <div class="tkc rv" style="--d:.1s"><h3>Learning</h3><div class="tags"><span class="tag">Python</span><span class="tag">Tableau</span><span class="tag">Jira</span><span class="tag">Confluence</span></div></div>
+    <div class="tkc rv"><h3>Used in projects and at work</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">SQL (MySQL, PostgreSQL)</span><span class="tag">Python (pandas)</span><span class="tag">Excel</span><span class="tag">draw.io</span><span class="tag">BRDs and user stories</span><span class="tag">Process maps</span></div></div>
+    <div class="tkc rv" style="--d:.1s"><h3>Learning</h3><div class="tags"><span class="tag">Tableau</span><span class="tag">Jira</span><span class="tag">Confluence</span></div></div>
   </div>
   <p class="certs">Microsoft Power BI Data Analyst Associate (PL-300). CBAP preparation (training, not a certificate).</p>
 </div></section>
@@ -494,13 +514,15 @@ section.alt { background:color-mix(in srgb, var(--bg2) 80%, transparent); }
     { q: "Two stakeholders want opposite things. What do you do?", k: ["stakeholder","conflict","disagree","opposite","scope","canteen"], big: "11:00", cap: "Order cut-off from my canteen case study",
       a: "I write each need down, link it to the business goal, show the impact of each choice, and take it to the decision maker. In my canteen case study, employees wanted flexible ordering and the kitchen needed fixed numbers early. The answer was a cut-off at 11:00, with orders locked at checkout." },
     { q: "What have you automated?", k: ["automat","macro","saved","time","ssp","report"], big: "1 macro", cap: "Automates the early morning report at SSP",
-      a: "Managers spent time every morning building the same report. I built a macro that automates it, so everyone who uses the report saves time." }
+      a: "Managers spent time every morning building the same report. I built a macro that automates it, so everyone who uses the report saves time." },
+    { q: "How do you handle bad data?", k: ["bad data","clean","quality","missing","reject","python","pipeline","council","audit"], big: "50,000 = 49,570 + 180 + 250", cap: "Every row accounted for in my council spending project",
+      a: "I never delete bad rows silently. In my council spending project, Python sends invalid rows to a rejected file and questionable ones to a review file, each with a reason code and its line number in the source. Then I prove nothing was lost: accepted, rejected and review rows add back to 50,000, and the same total matches in Python, SQL and Power BI." }
   ];
   var msgs = document.getElementById("msgs"), chips = document.getElementById("chips"), form = document.getElementById("form"), inp = document.getElementById("inp");
   var sn = document.getElementById("stepn"), sb = document.getElementById("stepbar"), busy = false, reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   function bubble(cls, html) { var m = document.createElement("div"); m.className = "m " + cls; m.innerHTML = html; msgs.appendChild(m); return m; }
   function esc(t) { var s = document.createElement("span"); s.textContent = t; return s.innerHTML; }
-  function mark(i) { Array.prototype.forEach.call(chips.children, function (c, k) { c.setAttribute("aria-pressed", k === i ? "true" : "false"); }); sn.textContent = (i + 1) + " / 4"; sb.style.width = ((i + 1) * 25) + "%"; }
+  function mark(i) { Array.prototype.forEach.call(chips.children, function (c, k) { c.setAttribute("aria-pressed", k === i ? "true" : "false"); }); sn.textContent = (i + 1) + " / 5"; sb.style.width = ((i + 1) * 20) + "%"; }
   function answer(i, text) {
     if (busy) return; busy = true; mark(i); msgs.innerHTML = "";
     bubble("u", esc(text));
@@ -513,7 +535,7 @@ section.alt { background:color-mix(in srgb, var(--bg2) 80%, transparent); }
     QA.forEach(function (d, i) { var s = 0; d.k.forEach(function (k) { if (l.indexOf(k) > -1) s++; }); if (s > sc) { sc = s; best = i; } });
     inp.value = "";
     if (best > -1) { answer(best, v); }
-    else { msgs.innerHTML = ""; bubble("u", esc(v)); bubble("a", "I only have four prepared answers here. Pick one of the questions on the left, or message me on LinkedIn and ask directly."); }
+    else { msgs.innerHTML = ""; bubble("u", esc(v)); bubble("a", "I only have five prepared answers here. Pick one of the questions on the left, or message me on LinkedIn and ask directly."); }
   });
   answer(0, QA[0].q);
 })();
