@@ -402,8 +402,8 @@ section.alt { background:color-mix(in srgb, var(--bg2) 80%, transparent); }
 <section id="toolkit"><div class="wrap">
   <div class="sec-h"><div><p class="mono">Toolkit</p><h2 class="rv">What I use, <em>and what I'm learning.</em></h2></div></div>
   <div class="tk">
-    <div class="tkc rv"><h3>Used in projects and at work</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">SQL (MySQL, PostgreSQL)</span><span class="tag">Python (pandas)</span><span class="tag">Excel</span><span class="tag">draw.io</span><span class="tag">BRDs and user stories</span><span class="tag">Process maps</span></div></div>
-    <div class="tkc rv" style="--d:.1s"><h3>Learning</h3><div class="tags"><span class="tag">Tableau</span><span class="tag">Jira</span><span class="tag">Confluence</span></div></div>
+    <div class="tkc rv"><h3>Used in projects and at work</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">SQL (MySQL, PostgreSQL)</span><span class="tag">Python (pandas)</span><span class="tag">Excel</span><span class="tag">Jira</span><span class="tag">draw.io</span><span class="tag">BRDs and user stories</span><span class="tag">Process maps</span></div></div>
+    <div class="tkc rv" style="--d:.1s"><h3>Learning</h3><div class="tags"><span class="tag">Tableau</span><span class="tag">Confluence</span></div></div>
   </div>
   <p class="certs">Microsoft Power BI Data Analyst Associate (PL-300). CBAP preparation (training, not a certificate).</p>
 </div></section>
@@ -449,6 +449,7 @@ section.alt { background:color-mix(in srgb, var(--bg2) 80%, transparent); }
     kanban: function () { return '<svg viewBox="0 0 108 76"><rect x="4" y="4" width="30" height="62" rx="3"/><rect x="39" y="4" width="30" height="62" rx="3"/><rect x="74" y="4" width="30" height="62" rx="3"/><rect x="8" y="12" width="22" height="10" rx="2"/><rect x="8" y="26" width="22" height="10" rx="2"/><rect x="43" y="12" width="22" height="10" rx="2"/><rect x="78" y="12" width="22" height="10" rx="2"/><rect x="78" y="26" width="22" height="10" rx="2"/><rect x="78" y="40" width="22" height="10" rx="2"/></svg>'; },
     kpi: function () { return '<svg viewBox="0 0 90 56"><rect x="4" y="4" width="82" height="48" rx="5"/><text x="12" y="17">KPI</text><path d="M12 42l14-9 11 5 15-15 12 7 14-12"/></svg>'; },
     story: function () { return '<svg viewBox="0 0 92 62"><rect x="4" y="4" width="84" height="54" rx="4"/><path d="M12 16h44M12 26h66M12 36h56"/><text x="12" y="50">USER STORY</text></svg>'; },
+    py: function () { return '<svg viewBox="0 0 96 70"><rect x="4" y="4" width="88" height="62" rx="5"/><path d="M4 18h88"/><circle cx="12" cy="11" r="2"/><circle cx="20" cy="11" r="2"/><path d="M30 32l-10 10 10 10M66 32l10 10-10 10M54 28l-12 28"/></svg>'; },
     gantt: function () { return '<svg viewBox="0 0 110 62"><path d="M6 4v50h100"/><rect x="16" y="10" width="40" height="8" rx="2"/><rect x="34" y="26" width="44" height="8" rx="2"/><rect x="58" y="42" width="40" height="8" rx="2"/></svg>'; }
   };
   function place(box, list) {
@@ -486,7 +487,7 @@ section.alt { background:color-mix(in srgb, var(--bg2) 80%, transparent); }
 
   // hero tool chips (generic icons, honest labels)
   var tools = document.getElementById("tools");
-  if (tools) tools.innerHTML = [["bars","Power BI"],["cyl","SQL"],["grid","Excel"],["doc","BRD"],["usecase","Use cases"],["flow","Process maps"],["story","User stories"]].map(function (t) {
+  if (tools) tools.innerHTML = [["bars","Power BI"],["cyl","SQL"],["py","Python"],["grid","Excel"],["kanban","Jira"],["doc","BRD"],["usecase","Use cases"],["flow","Process maps"],["story","User stories"]].map(function (t) {
     return '<span class="tool">' + T[t[0]](t[1]) + t[1] + '</span>'; }).join("");
 
   // small icons before section labels
